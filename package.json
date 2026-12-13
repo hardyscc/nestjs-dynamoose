@@ -22,7 +22,7 @@
     "@commitlint/config-angular": "19.8.1",
     "@nestjs/common": "11.2.12",
     "@nestjs/core": "11.2.12",
-    "@types/node": "22.20.7",
+    "@types/node": "22.20.8",
     "dynamoose": "4.2.0",
     "eslint": "9.39.5",
     "eslint-config-prettier": "10.2.0",
