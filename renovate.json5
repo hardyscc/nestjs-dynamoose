@@ -3,7 +3,7 @@
   extends: [
     "config:js-app",
     "schedule:weekends",
-    "npm:unpublishSafe",
+    "security:minimumReleaseAgeNpm",
     ":approveMajorUpdates",
     ":maintainLockFilesWeekly",
   ],
