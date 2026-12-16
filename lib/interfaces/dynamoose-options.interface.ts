@@ -16,8 +16,7 @@ export interface DynamooseModuleOptions {
 
 export interface DynamooseOptionsFactory {
   createDynamooseOptions():
-    | Promise<DynamooseModuleOptions>
-    | DynamooseModuleOptions;
+    Promise<DynamooseModuleOptions> | DynamooseModuleOptions;
 }
 
 export interface DynamooseModuleAsyncOptions extends Pick<
